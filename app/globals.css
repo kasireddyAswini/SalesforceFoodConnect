@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.login-btn {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}

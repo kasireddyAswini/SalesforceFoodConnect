@@ -1,0 +1,23 @@
+import arrow_forward from "@/assets/icons/arrow_forward.png"
+import home from "@/assets/icons/home.png"
+import location from "@/assets/icons/location.png"
+import lock from "@/assets/icons/lock.png"
+import mail from "@/assets/icons/mail.png"
+import mic from "@/assets/icons/mic.png"
+import notificationBell from "@/assets/icons/notification_bell.png"
+import person from "@/assets/icons/person.png"
+import search from "@/assets/icons/search.png"
+import user from "@/assets/icons/user.png"
+
+export default {
+    home,
+    user,
+    mail,
+    lock,
+    person,
+    notificationBell,
+    location,
+    arrow_forward,
+    mic,
+    search
+}
