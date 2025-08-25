@@ -8,6 +8,9 @@ import notificationBell from "@/assets/icons/notification_bell.png"
 import person from "@/assets/icons/person.png"
 import search from "@/assets/icons/search.png"
 import user from "@/assets/icons/user.png"
+import explore from "@/assets/icons/explore.png"
+import heart from "@/assets/icons/heart.png"
+import profile from "@/assets/icons/profile.png"
 
 export default {
     home,
@@ -19,5 +22,8 @@ export default {
     location,
     arrow_forward,
     mic,
-    search
+    search,
+    explore,
+    heart,
+    profile
 }

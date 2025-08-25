@@ -10,7 +10,7 @@ interface Icon {
 
 const TabIcon = ({ focused, icon, title }: Icon) => (
   <View className='flex-1 text-gray-500 flex flex-col items-center'>
-    <Image source={icon} className='mt-3' tintColor={`${focused ? '#2F2F2F' : "#6b7280"}`} resizeMode='contain' style={{ width: 30, height: 30 }} />
+    <Image source={icon} className='mt-3' tintColor={'#000000'} resizeMode='contain' style={{ width: 30, height: 30 }} />
     <Text className='font-semibold text-md mt-1 text-white' style={{ fontWeight: 700 }}>{title}</Text>
   </View>
 )
@@ -35,6 +35,39 @@ const TabsLayout = () => {
           headerShown: false,
           tabBarIcon: ({ focused }) => (
             <TabIcon focused={focused} icon={icons.home} title='Home' />
+          )
+
+        }}
+      />
+      <Tabs.Screen
+        name='explore'
+        options={{
+          title: "Explore",
+          headerShown: false,
+          tabBarIcon: ({ focused }) => (
+            <TabIcon focused={focused} icon={icons.explore} title='Explore' />
+          )
+
+        }}
+      />
+      <Tabs.Screen
+        name='wishlist'
+        options={{
+          title: "WishList",
+          headerShown: false,
+          tabBarIcon: ({ focused }) => (
+            <TabIcon focused={focused} icon={icons.heart} title='WishList' />
+          )
+
+        }}
+      />
+      <Tabs.Screen
+        name='profile'
+        options={{
+          title: "Profile",
+          headerShown: false,
+          tabBarIcon: ({ focused }) => (
+            <TabIcon focused={focused} icon={icons.profile} title='Profile' />
           )
 
         }}
