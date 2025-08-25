@@ -8,6 +8,7 @@ import hero_eclipse from "@/assets/images/hero_eclipse.png"
 import hero_mango from "@/assets/images/hero_mango.png"
 import spiral from "@/assets/images/spiral.png"
 import splash from "@/assets/images/splash.png"
+import verifyOtp from "@/assets/images/verifyOtp.png"
 
 export default {
     google,
@@ -20,5 +21,6 @@ export default {
     apple_login,
     facebook_login,
     hero_eclipse,
-    hero_mango
+    hero_mango,
+    verifyOtp
 }

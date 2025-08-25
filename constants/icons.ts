@@ -11,6 +11,9 @@ import user from "@/assets/icons/user.png"
 import explore from "@/assets/icons/explore.png"
 import heart from "@/assets/icons/heart.png"
 import profile from "@/assets/icons/profile.png"
+import arrow_back from "@/assets/icons/arrow_back.png"
+import distributor from "@/assets/icons/distributor.png"
+import customer from "@/assets/icons/customer.png"
 
 export default {
     home,
@@ -25,5 +28,8 @@ export default {
     search,
     explore,
     heart,
-    profile
+    profile,
+    arrow_back,
+    distributor,
+    customer
 }

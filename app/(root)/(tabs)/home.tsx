@@ -120,7 +120,8 @@ const Home = () => {
                       </View>
                     ))}
                     <View>
-                      <Text className="text-center font-medium">+5 <br />More</Text>
+                      <Text className="text-center font-medium">+5</Text>
+                      <Text className="text-center">More</Text>
                     </View>
                   </View>
 
