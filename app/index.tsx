@@ -16,7 +16,7 @@ export default function Index() {
       <View className="relative">
         <Image source={images.circle} className="w-full h-20" style={{ width: '100%', height: 165 }} />
         <View className="absolute bottom-1/3 flex items-center justify-center w-full">
-          <Text className="text-[40px] text-[#FDAA5D] font-bold">Miracle<span className="text-[#4AB7B6]">Mango</span></Text>
+          <Text className="text-[40px]  text-[#4AB7B6] font-bold">Miracle<span className="text-[#FDAA5D]">Mango</span></Text>
         </View>
       </View>
 

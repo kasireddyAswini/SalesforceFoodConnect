@@ -19,7 +19,7 @@ const CustomerSignUp = () => {
                     </View>
                 </View>
                 <View className='p-5'>
-                    <Text className="text-2xl text-[#FDAA5D] font-bold">Miracle<span className="text-[#4AB7B6]">Mango</span></Text>
+                    <Text className="text-2xl text-[#4AB7B6] font-bold">Miracle<span className="text-[#FDAA5D]">Mango</span></Text>
                 </View>
 
                 <View className='mt-5'>
@@ -29,16 +29,16 @@ const CustomerSignUp = () => {
                 <form className='px-10 mt-8 space-y-5'>
                     <View>
                         <label className='text-[#2A2A2A] font-medium'>First Name</label>
-                        <TextInput placeholder='John' className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1] text-lg placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]' />
+                        <TextInput placeholder='Enter First Name' className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1] text-lg placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]' />
                     </View>
                     <View>
                         <label className='text-[#2A2A2A] font-medium'>Last Name</label>
-                        <TextInput placeholder='Vesli Chitri' className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1] text-lg placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]' />
+                        <TextInput placeholder='Enter Last Name' className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1] text-lg placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]' />
                     </View>
                     <View>
                         <label className='text-[#2A2A2A] font-medium'>Phone Number</label>
                         <View className='flex flex-row items-center justify-center gap-5'>
-                            <select className='bg-[#FDFDFD] px-2 py-3 rounded-xl border border-[#D1D1D1]' disabled >
+                            <select className='bg-[#FDFDFD] px-2 py-3 rounded-xl border border-[#D1D1D1] text-lg mt-2' disabled >
                                 <option value="+91">+91</option>
                             </select>
                             <TextInput
@@ -47,29 +47,18 @@ const CustomerSignUp = () => {
                         </View>
                     </View>
                     <View>
-                        <label className='text-[#2A2A2A] font-medium'>Phone Number</label>
+                        <label className='text-[#2A2A2A] font-medium'>Email</label>
                         <TextInput
-                            placeholder='abc@gmail.com'
+                            placeholder='Enter Email'
                             className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1] text-lg placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]' />
                     </View>
                     <View className='relative'>
                         <select className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1]  placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]'>
-                            <option value="">Country</option>
-                            <option value="INDIA">INDIA</option>
+                            {/* <option value="">Country</option> */}
+                            <option value="IND">INDIA</option>
                         </select>
                     </View>
-                    <View className='relative'>
-                        <select className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1]  placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]'>
-                            <option value="">State</option>
-                            <option value="AP">Andhra Pradesh</option>
-                        </select>
-                    </View>
-                    <View className='relative'>
-                        <select className='bg-[#FDFDFD] px-5 py-3 rounded-xl border border-[#D1D1D1]  placeholder:text-[#696969] mt-2 outline-none focus:outline-[#6ECB9E]'>
-                            <option value="">District</option>
-                            <option value="Visakhapatnam">Visakhapatnam</option>
-                        </select>
-                    </View>
+                    
 
                     <View>
                         <button className='bg-[#6ECB9E] w-full py-4 text-white font-medium rounded-2xl'>

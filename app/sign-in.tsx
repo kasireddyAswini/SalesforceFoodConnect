@@ -130,7 +130,7 @@ const Login = () => {
                         </View>
                     </View>
                     <View className='p-5'>
-                        <Text className="text-2xl text-[#FDAA5D] font-bold">Miracle<span className="text-[#4AB7B6]">Mango</span></Text>
+                        <Text className="text-2xl text-[#4AB7B6] font-bold">Miracle<span className="text-[#FDAA5D]">Mango</span></Text>
                     </View>
 
                     <View className='mt-20 px-5'>

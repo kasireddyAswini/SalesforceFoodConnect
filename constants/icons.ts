@@ -14,6 +14,11 @@ import profile from "@/assets/icons/profile.png"
 import arrow_back from "@/assets/icons/arrow_back.png"
 import distributor from "@/assets/icons/distributor.png"
 import customer from "@/assets/icons/customer.png"
+import address from '@/assets/icons/address.png'
+import company from "@/assets/icons/company.png"
+import bank from "@/assets/icons/bank.png"
+import business from "@/assets/icons/business.png"
+import check from "@/assets/icons/check.png"
 
 export default {
     home,
@@ -31,5 +36,10 @@ export default {
     profile,
     arrow_back,
     distributor,
-    customer
+    customer,
+    address,
+    company,
+    bank,
+    business,
+    check
 }

@@ -24,7 +24,7 @@ const TabsLayout = () => {
         tabBarStyle: {
           backgroundColor: '#FFFFFF',
           position: 'absolute',
-          minHeight: 60,
+          minHeight: 70,
           borderTopColor: '#e5e5e5'
         }
       }}>

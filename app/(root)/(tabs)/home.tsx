@@ -10,7 +10,7 @@ const HomeHeader = () => {
   return (
     <View className='bg-white w-full h-20 flex items-center justify-center absolute top-0 p-5'>
       <View className='w-full flex flex-row items-center justify-between'>
-        <Text className="text-2xl text-[#FDAA5D] font-bold">Miracle<span className="text-[#4AB7B6]">Mango</span></Text>
+        <Text className="text-2xl text-[#4AB7B6]  font-bold">Miracle<span className="text-[#FDAA5D]">Mango</span></Text>
         <View>
           <View className='bg-[#E8EFF3] p-2 rounded-full'>
             <Image source={icons.notificationBell} style={{ width: 25, height: 25 }} />
@@ -30,7 +30,7 @@ const mangoeTypes = [
 const Home = () => {
 
   return (
-    <ScrollView>
+    <ScrollView className="">
       <View className='bg-white mb-14'>
         <HomeHeader />
         <View className='mt-24 px-5'>
