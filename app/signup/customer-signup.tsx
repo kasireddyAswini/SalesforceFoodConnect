@@ -1,5 +1,5 @@
 import { View, Text, TextInput, ScrollView } from 'react-native'
-import React, { useState } from 'react'
+import  { useState } from 'react'
 
 const CustomerSignUp = () => {
     const [firstName, setFirstName] = useState('');

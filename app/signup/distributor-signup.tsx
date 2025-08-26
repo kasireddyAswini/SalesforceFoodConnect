@@ -69,9 +69,9 @@ const DistributorSignUp = () => {
         { id: 5, name: 'Bank Details', image: icons.bank, status: 'pending',
             fields: [
                 { id: 1, name: 'Bank Name', value: bankName, field: 'bankName', fieldType: 'text' },
-                { id: 2, name: 'Bank Account No', value: bankAccountNo, field: 'bankName', fieldType: 'text' },
-                { id: 3, name: 'Bank Address', value: bankAddress, field: 'bankName', fieldType: 'text' },
-                { id: 4, name: 'Bank Routing No', value: bankRoutingNo, field: 'bankName', fieldType: 'text' },
+                { id: 2, name: 'Bank Account No', value: bankAccountNo, field: 'bankAccountNo', fieldType: 'text' },
+                { id: 3, name: 'Bank Address', value: bankAddress, field: 'bankAddress', fieldType: 'text' },
+                { id: 4, name: 'Bank Routing No', value: bankRoutingNo, field: 'bankRoutingNo', fieldType: 'text' },
             ]
          },
         { id: 6, name: 'Promoter Details', image: icons.company, status: 'pending',
@@ -120,6 +120,41 @@ const DistributorSignUp = () => {
 
         if(field === 'confirmPassword'){
             setConfirmPassword(text);
+        }
+        if(field == 'bankName'){
+            if(!/^[A-Za-z]*$/.test(text)) return;
+            setBankName(text);
+            return;
+        }
+        if(field == 'bankAccountNo'){
+            if(!/^[0-9]*$/.test(text)) return;
+            setBankAccountNo(text);
+            return;
+        }
+        if(field == 'bankAddress'){
+            if(!/^[A-Za-z,-/s0-9:]*$/.test(text)) return;
+            setBankAddress(text);
+            return;
+        }
+        if(field == 'bankRoutingNo'){
+            if(!/^[0-9a-zA-Z]*$/.test(text)) return;
+            setBankRoutingNo(text);
+            return;
+        }
+        if(field == 'promoterName'){
+            if(!/^[A-Za-z]*$/.test(text)) return;
+            setPromoterName(text);
+            return;
+        }
+        if(field =='promoterPhone'){
+            if(!/^[0-9]{10}$/.test(text)) return; 
+            setPromoterPhone(text);
+            return;
+        }
+        if(field == 'promoterEmail'){
+            if(!/^[a-zA-z0-9.@]$/.test(text)) return;
+            setPromoterEmail(text);
+            return;
         }
     }
     return (
@@ -199,6 +234,7 @@ const DistributorSignUp = () => {
                                     </View>
                                 </View>
                             )}
+                            
                             {item.name === 'Promoter Details' && (
                                 <View>
                                     <button className='bg-[#6ECB9E] py-4 rounded-xl font-medium text-white'>Submit</button>
