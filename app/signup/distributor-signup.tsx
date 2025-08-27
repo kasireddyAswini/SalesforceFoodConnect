@@ -123,8 +123,6 @@ const DistributorSignUp = () => {
         promoterEmail: /^[\w.@]*$/,
     };
 
-
-    // ✅ Common validation function
     const validateField = (field: string, value: string) => {
         if (field === "bankAccountNo") {
             if (value.length !== 12) {
@@ -143,9 +141,8 @@ const DistributorSignUp = () => {
         }
     }
 
-        return ""; // no error
+        return "";
     };
-    // Handle input change with real-time validation
     const onInputChange = (text: string, field: string) => {
         if (field === "bankAddress" && text.startsWith(" ")) {
             setErrors(prev => ({ ...prev, [field]: "Address cannot start with space" }));
@@ -157,9 +154,8 @@ const DistributorSignUp = () => {
                 setErrors(prev => ({ ...prev, [field]: "Only digits allowed" }));
                 return;
             }
-            if (text.length > 12) return;  // restrict to max 12 digits
+            if (text.length > 12) return; 
 
-            // ✅ Only set error when length < 12 and not empty
             setErrors(prev => ({
                 ...prev,
                 [field]: text.length > 0 && text.length < 12 ? "Account Number should be 12 digits" : ""
@@ -171,9 +167,8 @@ const DistributorSignUp = () => {
                 setErrors(prev => ({ ...prev, [field]: "Only digits allowed" }));
                 return;
             }
-            if (text.length > 9) return;  // restrict to max 9 digits
+            if (text.length > 9) return;  
 
-            // ✅ Only set error when length < 9 and not empty
             setErrors(prev => ({
                 ...prev,
                 [field]: text.length > 0 && text.length < 9 ? "Routing Number should be 9 digits" : ""
@@ -184,19 +179,17 @@ const DistributorSignUp = () => {
                 setErrors(prev => ({ ...prev, [field]: "Only digits allowed" }));
                 return;
             }
-            if (text.length > 10) return;  // restrict to max 10 digits
+            if (text.length > 10) return;  
 
-            // ✅ Only set error when length < 10 and not empty
             setErrors(prev => ({
                 ...prev,
                 [field]: text.length > 0 && text.length < 10 ? "Phone Number should be 10 digits" : ""
             }));
         }
 
-        // Allow only valid characters for other fields
         if (patterns[field] && !patterns[field].test(text)) {
             setErrors(prev => ({ ...prev, [field]: "Only valid characters allowed" }));
-            return; // Block invalid characters
+            return; 
         } else {
             setErrors(prev => ({ ...prev, [field]: "" }));
         }
